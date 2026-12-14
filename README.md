@@ -1,4 +1,4 @@
-# S1_search_download
+# Sentinel-1 查找、下载脚本
 
 按研究区范围**搜索、查看分幅、批量下载** Sentinel-1 IW SLC 数据（数据来自 [ASF](https://search.asf.alaska.edu)）。
 
